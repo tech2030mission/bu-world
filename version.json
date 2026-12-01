@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "url": "https://github.com/tech2030mission/bu-world/releases/download/v1.3/bu-world-1.3.apk",
-  "notes": "1.3 replaces Trust Wallet with Proton Wallet, swaps 2048 for Blast Block, and opens TikTok in desktop mode to suppress download prompts.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "url": "https://github.com/tech2030mission/bu-world/releases/download/v1.4/bu-world-1.4.apk",
+  "notes": "1.4 replaces Outlook with Tuta Mail, a free, fast, encrypted webmail that loads in the in-app viewer.",
   "page": "https://github.com/tech2030mission/bu-world/releases/latest"
 }
