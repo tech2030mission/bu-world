@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "url": "https://github.com/tech2030mission/bu-world/releases/download/v1.6/bu-world-1.6.apk",
-  "notes": "1.6 adds syntax colours and Python editing, a YouTube-style video player, and a smarter offline AI agent.",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "url": "https://github.com/tech2030mission/bu-world/releases/download/v1.7/bu-world-1.7.apk",
+  "notes": "1.7 fixes chess (board orientation, CPU move races, black pieces, game-over state), Blast Block drop alignment, and the Toolbox video player. The terminal now runs real bundled Python 3.12 offline.",
   "page": "https://github.com/tech2030mission/bu-world/releases/latest"
 }
